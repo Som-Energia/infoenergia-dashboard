@@ -21,7 +21,7 @@ export const TimeCurvesContextProvider = (props) => {
       setTimeCurves([])
       const requestData = async () => {
         const responses = await Promise.all(
-          [3, 2, 1, 0].map((yearsago) => {
+          [5, 4, 3, 2, 1, 0].map((yearsago) => {
             return getTimeCurves({
               token,
               cups: contract.cups,
